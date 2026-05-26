@@ -1,0 +1,121 @@
+[
+  {
+    "id": 101,
+    "json_payload": "{\"user\":\"Budi\",\"SOP_Kategori\":\"Cuti\",\"Isi\":\"Karyawan berhak cuti 12 hari setahun.\"}"
+  },
+  {
+    "id": 102,
+    "json_payload": "{\"user\":\"Siti\",\"SOP_Kategori\":\"  Lembur \",\"Isi\":\"Lembur akhir pekan dibayar 2x lipat.\"}"
+  },
+  {
+    "id": 103,
+    "json_payload": "{\"user\":\"Andi\",\"SOP_Kategori\":\"Resign\",\"Isi\":null}"
+  },
+  { "id": 104, "json_payload": "KORUP_DATA_BUKAN_JSON_AA123" },
+
+  {
+    "id": 105,
+    "json_payload": "{\"user\":\"Rina\",\"SOP_Kategori\":\"Absensi\",\"Isi\":\"Keterlambatan lebih dari 15 menit dicatat sebagai pelanggaran.\"}"
+  },
+  {
+    "id": 106,
+    "json_payload": "{\"user\":\"Dewi\",\"SOP_Kategori\":\"  Gaji\",\"Isi\":\"Slip gaji tersedia setiap tanggal 25 melalui portal HR.\"}"
+  },
+  {
+    "id": 107,
+    "json_payload": "{\"user\":\"Fajar\",\"SOP_Kategori\":\"Kesehatan  \",\"Isi\":\"Klaim kesehatan maksimal 3.000.000 per tahun dengan bukti kuitansi.\"}"
+  },
+  {
+    "id": 108,
+    "json_payload": "{\"user\":\"Agus\",\"SOP_Kategori\":\"Perjalanan Dinas\",\"Isi\":\"Perjalanan dinas harus disetujui atasan minimal 3 hari sebelumnya.\"}"
+  },
+  {
+    "id": 109,
+    "json_payload": "{\"user\":\"Nina\",\"SOP_Kategori\":\"Cuti\",\"Isi\":\"Pengajuan cuti dilakukan melalui sistem dan disetujui oleh atasan.\"}"
+  },
+  {
+    "id": 110,
+    "json_payload": "{\"user\":\"Tono\",\"SOP_Kategori\":\"Lembur\",\"Isi\":\"Lembur hari kerja dihitung setelah 1 jam melewati jam kerja.\"}"
+  },
+
+  { "id": 111, "json_payload": "{\"user\":\"Sari\",\"SOP_Kategori\":\"Resign\",\"Isi\":\"Pengunduran diri diajukan minimal 30 hari sebelum tanggal efektif.\"}" },
+  { "id": 112, "json_payload": "{\"user\":\"Bayu\",\"SOP_Kategori\":\"Absensi\",\"Isi\":\"Tidak hadir tanpa keterangan lebih dari 2 hari berturut-turut akan diproses HR.\"}" },
+  { "id": 113, "json_payload": "{\"user\":\"Lina\",\"SOP_Kategori\":\"Gaji\",\"Isi\":\"Perubahan rekening gaji harus dilaporkan paling lambat tanggal 20.\"}" },
+  { "id": 114, "json_payload": "{\"user\":\"Iqbal\",\"SOP_Kategori\":\"Kesehatan\",\"Isi\":\"Rawat inap memerlukan surat rujukan dokter untuk proses klaim.\"}" },
+  { "id": 115, "json_payload": "{\"user\":\"Wawan\",\"SOP_Kategori\":\"Perjalanan Dinas\",\"Isi\":\"Biaya transport diganti sesuai kuitansi, maksimum sesuai kebijakan.\"}" },
+
+  { "id": 116, "json_payload": "{\"user\":\"Hana\",\"SOP_Kategori\":\"Cuti\",\"Isi\":\"Cuti tahunan tidak dapat diuangkan kecuali ketentuan tertentu.\"}" },
+  { "id": 117, "json_payload": "{\"user\":\"Yoga\",\"SOP_Kategori\":\"  Lembur \",\"Isi\":\"Pengajuan lembur harus tercatat di sistem sebelum pekerjaan dimulai.\"}" },
+  { "id": 118, "json_payload": "{\"user\":\"Putri\",\"SOP_Kategori\":\"Resign\",\"Isi\":null}" },
+  { "id": 119, "json_payload": "{\"user\":\"Adit\",\"SOP_Kategori\":\"Absensi\",\"Isi\":null}" },
+  { "id": 120, "json_payload": "INI_JUGA_KORUP_TIDAK_JSON" },
+
+  {
+    "id": 121,
+    "json_payload": "{\"user\":\"Dian\",\"SOP_Kategori\":\"Gaji\",\"Isi\":\"Lembur dibayarkan bersama gaji bulan berjalan jika disetujui.\"}"
+  },
+  {
+    "id": 122,
+    "json_payload": "{\"user\":\"Hendra\",\"SOP_Kategori\":\"Kesehatan\",\"Isi\":\"Klaim diajukan maksimal 14 hari setelah tanggal transaksi.\"}"
+  },
+  {
+    "id": 123,
+    "json_payload": "{\"user\":\"Maya\",\"SOP_Kategori\":\"Perjalanan Dinas\",\"Isi\":\"Akomodasi hotel mengikuti standar grade karyawan.\"}"
+  },
+
+  { "id": 124, "json_payload": "{\"user\":\"Joko\",\"SOP_Kategori\":\"Cuti\",\"Isi\":\"Cuti sakit memerlukan surat dokter.\"}" },
+  { "id": 125, "json_payload": "{\"user\":\"Vina\",\"SOP_Kategori\":\"Absensi\",\"Isi\":\"Wajib check-in dan check-out melalui aplikasi.\"}" },
+  { "id": 126, "json_payload": "{\"user\":\"Rio\",\"SOP_Kategori\":\"Gaji\",\"Isi\":\"Potongan pajak dihitung sesuai peraturan yang berlaku.\"}" },
+
+  { "id": 127, "json_payload": "{\"user\":\"Nadia\",\"SOP_Kategori\":\"Kesehatan\",\"Isi\":\"Klaim kacamata dapat diajukan 1 kali per tahun.\"}" },
+  { "id": 128, "json_payload": "{\"user\":\"Seno\",\"SOP_Kategori\":\"Perjalanan Dinas\",\"Isi\":\"Penggunaan kendaraan pribadi memerlukan persetujuan tertulis.\"}" },
+
+  { "id": 129, "json_payload": "{\"user\":\"Mila\",\"SOP_Kategori\":\"Cuti\",\"Isi\":\"Cuti melahirkan mengikuti ketentuan perundangan.\"}" },
+  { "id": 130, "json_payload": "{\"user\":\"Tari\",\"SOP_Kategori\":\"Lembur\",\"Isi\":\"Lembur maksimal 3 jam per hari kecuali keadaan darurat.\"}" },
+  { "id": 131, "json_payload": "{\"user\":\"Arif\",\"SOP_Kategori\":\"Resign\",\"Isi\":\"Serah terima pekerjaan wajib dilakukan sebelum hari terakhir.\"}" },
+
+  { "id": 132, "json_payload": "{\"user\":\"Rafi\",\"SOP_Kategori\":\"Cuti\",\"Isi\":\"\"}" },
+  { "id": 133, "json_payload": "{\"user\":\"Novi\",\"SOP_Kategori\":\"Absensi\",\"Isi\":\"   \"}" },
+
+  { "id": 134, "json_payload": "{\"user\":\"Eka\",\"SOP_Kategori\":\"Gaji\",\"Isi\":\"Bonus dibayarkan sesuai performa dan kebijakan perusahaan.\"}" },
+  { "id": 135, "json_payload": "{\"user\":\"Bima\",\"SOP_Kategori\":\"Kesehatan\",\"Isi\":\"Klaim tanpa kuitansi tidak dapat diproses.\"}" },
+
+  { "id": 136, "json_payload": "{\"user\":\"Salsa\",\"SOP_Kategori\":\"Perjalanan Dinas\",\"Isi\":\"Tiket pesawat dipesan melalui agen yang ditunjuk perusahaan.\"}" },
+  { "id": 137, "json_payload": "{\"user\":\"Robby\",\"SOP_Kategori\":\"Cuti\",\"Isi\":\"Cuti bersama mengikuti pengumuman resmi perusahaan.\"}" },
+  { "id": 138, "json_payload": "{\"user\":\"Ira\",\"SOP_Kategori\":\"Lembur\",\"Isi\":\"Lembur harus memiliki bukti pekerjaan dan disetujui atasan.\"}" },
+
+  { "id": 139, "json_payload": "{\"user\":\"Gilang\",\"SOP_Kategori\":\"Resign\",\"Isi\":\"Pengembalian aset perusahaan wajib dilakukan saat exit clearance.\"}" },
+  { "id": 140, "json_payload": "{\"user\":\"Tika\",\"SOP_Kategori\":\"Gaji\",\"Isi\":\"Kesalahan perhitungan gaji dilaporkan maksimal 7 hari setelah diterima.\"}" },
+
+  { "id": 141, "json_payload": "{\"user\":\"Dimas\",\"SOP_Kategori\":\"Kesehatan\",\"Isi\":\"Klaim keluarga inti sesuai syarat yang ditentukan HR.\"}" },
+  { "id": 142, "json_payload": "{\"user\":\"Ayu\",\"SOP_Kategori\":\"Absensi\",\"Isi\":\"Izin tidak masuk kerja diajukan sebelum jam 09.00.\"}" },
+
+  { "id": 143, "json_payload": "{\"user\":\"Rangga\",\"SOP_Kategori\":\"Perjalanan Dinas\",\"Isi\":\"Per diem diberikan sesuai kota tujuan dan lama perjalanan.\"}" },
+  { "id": 144, "json_payload": "{\"user\":\"Lukman\",\"SOP_Kategori\":\"Cuti\",\"Isi\":\"Cuti harus dijadwalkan agar tidak mengganggu operasional.\"}" },
+
+  { "id": 145, "json_payload": "{\"user\":\"Naufal\",\"SOP_Kategori\":\"Lembur\",\"Isi\":\"Lembur tanpa approval tidak akan dibayarkan.\"}" },
+  { "id": 146, "json_payload": "{\"user\":\"Yuni\",\"SOP_Kategori\":\"Resign\",\"Isi\":\"Karyawan wajib mengikuti exit interview dengan HR.\"}" },
+
+  { "id": 147, "json_payload": "{\"user\":\"Kiki\",\"SOP_Kategori\":\"Absensi\",\"Isi\":\"Pengajuan izin terlambat harus disertai alasan yang jelas.\"}" },
+
+  { "id": 148, "json_payload": "{\"user\":\"Hilda\",\"SOP_Kategori\":\"Gaji\",\"Isi\":\"THR dibayarkan sesuai ketentuan pemerintah.\"}" },
+  { "id": 149, "json_payload": "{\"user\":\"Tegar\",\"SOP_Kategori\":\"Kesehatan\",\"Isi\":\"Kontak HR tersedia untuk pertanyaan terkait manfaat kesehatan.\"}" },
+
+  { "id": 150, "json_payload": "{\"user\":\"Sinta\",\"SOP_Kategori\":\"Perjalanan Dinas\",\"Isi\":\"Laporan perjalanan dinas diserahkan maksimal 5 hari kerja setelah kembali.\"}" },
+
+  { "id": 151, "json_payload": "{\"user\":\"Zaki\",\"SOP_Kategori\":\"Cuti\",\"Isi\":\"Cuti darurat dapat diajukan via email jika sistem tidak tersedia.\"}" },
+
+  { "id": 152, "json_payload": "{\"user\":\"Omar\",\"SOP_Kategori\":\"Lembur\",\"Isi\":\"\"}" },
+
+  { "id": 153, "json_payload": "{\"user\":\"Lala\",\"SOP_Kategori\":\"Resign\",\"Isi\":\"\"}" },
+
+  { "id": 154, "json_payload": "{\"user\": \"Nico\", \"SOP_Kategori\": \"Cuti\", \"Isi\": \"JSON ini sengaja rusak\"" },
+  { "id": 155, "json_payload": "{\"user\":\"Bella\",\"SOP_Kategori\":\"  Kesehatan\",\"Isi\":\"Pengajuan klaim dilakukan melalui portal dengan lampiran dokumen.\"}" },
+  { "id": 156, "json_payload": "{not a json payload}" },
+
+  { "id": 157, "json_payload": "{\"user\":\"Fina\",\"SOP_Kategori\":\"Absensi\",\"Isi\":\"Absensi manual hanya untuk kondisi khusus dan harus disetujui HR.\"}" },
+  { "id": 158, "json_payload": "{\"user\":\"Rudy\",\"SOP_Kategori\":\"Gaji\",\"Isi\":\"Kompensasi lembur mengikuti peraturan dan kebijakan internal.\"}" },
+  { "id": 159, "json_payload": "{\"user\":\"Nita\",\"SOP_Kategori\":\"Perjalanan Dinas\",\"Isi\":\"Biaya makan diganti sesuai batas maksimum harian.\"}" },
+
+  { "id": 160, "json_payload": "<<<KORUP<<<\"user\":\"X\"" }
+]
